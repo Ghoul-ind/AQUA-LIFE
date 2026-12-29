@@ -1,3 +1,4 @@
+
 # AQUA~LIFE
 - A website to know more about our deep sea.
 
@@ -14,8 +15,8 @@
 - I didn't used any ai to create this website.
 
 # Images of website
-
+<img width="1902" height="962" alt="Screenshot 2026-12-29 190739" src="https://github.com/user-attachments/assets/f66c57a0-c6e1-462b-bf8b-206abd7c0cc0" />
 
 # Updates
-
+Added and styled the homepage of the website!!
 
